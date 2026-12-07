@@ -1,0 +1,16 @@
+.DS_Store
+.mypy_cache/
+**/__pycache__/
+*.pyc
+
+# Project media, HyperFrames build artifacts, and generated deliverables
+/projects/*/input/*
+!/projects/*/input/.gitkeep
+/projects/*/template/*
+!/projects/*/template/.gitkeep
+/projects/*/work/*
+!/projects/*/work/.gitkeep
+/projects/*/review/*
+!/projects/*/review/.gitkeep
+/projects/*/output/*
+!/projects/*/output/.gitkeep
