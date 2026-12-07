@@ -103,6 +103,7 @@ MEDIA/
    - Đưa `mixed_audio.wav` và các asset cần dùng vào `projects/$DU_AN/work/hf_project/assets/`.
 3. **Dựng composition có thể chỉnh sửa được trong `hf_project/index.html` (và `compositions/`):**
    - Chia track rõ ràng: Video footage (`track 0`), Thẻ tiêu đề / Badge / CTA (`track 1`, `data-track-kind="graphics"`), Phụ đề nhả chữ từng từ bằng GSAP (`track 2`, `data-track-kind="captions"`), Âm thanh (`track 3`, `<audio id="main-audio">`).
+   - **Luôn dựng tiêu đề, badge, CTA và phụ đề bằng HTML/CSS thuần đúng kích thước nội dung (`width: max-content`, KHÔNG dùng ảnh PNG full-screen `1080×1920` và KHÔNG đặt `pointer-events: none`)** để người dùng có thể bấm chọn, kéo di chuyển và sửa chữ trực tiếp trên canvas của HyperFrames Studio.
    - Đảm bảo vùng an toàn TikTok `9:16`: chữ & phụ đề không bị nút tương tác bên phải hoặc mô tả phía dưới che khuất.
 
 ### Giai đoạn 4: Kiểm tra tự động & Review trực tiếp trên HyperFrames Studio
