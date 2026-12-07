@@ -138,3 +138,12 @@ npx hyperframes render --output "../../output/final.mp4"
 - [ ] Video thành phẩm nằm đúng tại `projects/<ten-du-an>/output/final.mp4`, phát mượt, đúng màu SDR và khớp khung hình với bản Studio.
 - [ ] Âm thanh rõ ràng, cân bằng giữa giọng đọc, nhạc nền và SFX (`share/sfx/`).
 - [ ] Không chỉnh sửa hay làm hỏng file gốc trong `input/`, `template/`, `share/` và `../edit-video-toolchain/tools/`.
+
+---
+
+## 5. Phòng tránh lỗi cũ & Cải tiến quy trình liên tục (`docs/`)
+- **Trước khi dựng dự án mới:** Đọc [docs/LESSONS_LEARNED.md](docs/LESSONS_LEARNED.md) để tránh lặp lại các lỗi kỹ thuật đã từng gặp (HyperFrames Studio, HDR→SDR, đồng bộ `xfade`, `edge-tts`, phụ đề nhả chữ từng từ).
+- **Khi gặp lỗi mới hoặc tìm ra cách làm tốt hơn:**
+  - Ghi bổ sung lỗi + cách phòng tránh vào [docs/LESSONS_LEARNED.md](docs/LESSONS_LEARNED.md).
+  - Cập nhật lịch sử cải tiến / ý tưởng tối ưu tiếp theo vào [docs/WORKFLOW_IMPROVEMENTS.md](docs/WORKFLOW_IMPROVEMENTS.md).
+- **Dự án mẫu tham chiếu chuẩn:** `projects/quang-cao-dep-nesty/` (có đủ `work/hf_project/`, `work/build_hf.py`, `work/mixed_audio.wav` và `output/final.mp4`).
