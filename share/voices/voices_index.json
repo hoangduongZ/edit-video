@@ -1,0 +1,303 @@
+{
+  "sample_text": "Inbox thi bằng A1 nổ liên tục cả ngày! Học phí hồ sơ ưu đãi chỉ từ 500 nghìn, sinh viên giảm 50 nghìn, có bằng trên VNeID chỉ trong 7 ngày.",
+  "total_voices": 27,
+  "voices": [
+    {
+      "code": "VN01",
+      "engine": "vieneu-tts",
+      "voice_id": "Adam bựa",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách tự nhiên",
+      "featured": true,
+      "filename": "VN01_adam_bua_nam_bac.wav",
+      "duration_s": 9.68
+    },
+    {
+      "code": "VN02",
+      "engine": "vieneu-tts",
+      "voice_id": "Trúc Ly",
+      "gender": "Nữ",
+      "region": "Bắc",
+      "style": "Phong cách tự nhiên",
+      "featured": true,
+      "filename": "VN02_truc_ly_nu_bac.wav",
+      "duration_s": 8.16
+    },
+    {
+      "code": "VN03",
+      "engine": "vieneu-tts",
+      "voice_id": "Thiện Minh",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách kể chuyện",
+      "featured": true,
+      "filename": "VN03_thien_minh_nam_bac.wav",
+      "duration_s": 8.72
+    },
+    {
+      "code": "VN04",
+      "engine": "vieneu-tts",
+      "voice_id": "Mai Anh",
+      "gender": "Nữ",
+      "region": "Bắc",
+      "style": "Phong cách tin tức",
+      "featured": true,
+      "filename": "VN04_mai_anh_nu_bac.wav",
+      "duration_s": 9.68
+    },
+    {
+      "code": "VN05",
+      "engine": "vieneu-tts",
+      "voice_id": "Hải Đăng",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách tự nhiên",
+      "featured": true,
+      "filename": "VN05_hai_dang_nam_bac.wav",
+      "duration_s": 8.4
+    },
+    {
+      "code": "VN06",
+      "engine": "vieneu-tts",
+      "voice_id": "Thùy Dung",
+      "gender": "Nữ",
+      "region": "Nam",
+      "style": "Phong cách tin tức",
+      "featured": true,
+      "filename": "VN06_thuy_dung_nu_nam.wav",
+      "duration_s": 7.76
+    },
+    {
+      "code": "VN07",
+      "engine": "vieneu-tts",
+      "voice_id": "Thiền Tâm Đức",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách kể chuyện",
+      "featured": true,
+      "filename": "VN07_thien_tam_duc_nam_bac.wav",
+      "duration_s": 11.76
+    },
+    {
+      "code": "VN08",
+      "engine": "vieneu-tts",
+      "voice_id": "Ngọc Huyền",
+      "gender": "Nữ",
+      "region": "Bắc",
+      "style": "Giọng đọc tự nhiên",
+      "featured": true,
+      "filename": "VN08_ngoc_huyen_nu_bac.wav",
+      "duration_s": 8.64
+    },
+    {
+      "code": "VN09",
+      "engine": "vieneu-tts",
+      "voice_id": "Quang Sơn",
+      "gender": "Nam",
+      "region": "Trung",
+      "style": "Phong cách tự nhiên",
+      "featured": true,
+      "filename": "VN09_quang_son_nam_trung.wav",
+      "duration_s": 10.4
+    },
+    {
+      "code": "VN10",
+      "engine": "vieneu-tts",
+      "voice_id": "Ngọc Trân",
+      "gender": "Nữ",
+      "region": "Trung",
+      "style": "Phong cách tự nhiên",
+      "featured": true,
+      "filename": "VN10_ngoc_tran_nu_trung.wav",
+      "duration_s": 9.84
+    },
+    {
+      "code": "VN11",
+      "engine": "vieneu-tts",
+      "voice_id": "Minh Đức",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách tin tức",
+      "featured": false,
+      "filename": "VN11_minh_duc_nam_bac.wav",
+      "duration_s": 11.12
+    },
+    {
+      "code": "VN12",
+      "engine": "vieneu-tts",
+      "voice_id": "Phạm Tuyên",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách tự nhiên",
+      "featured": false,
+      "filename": "VN12_pham_tuyen_nam_bac.wav",
+      "duration_s": 8.72
+    },
+    {
+      "code": "VN13",
+      "engine": "vieneu-tts",
+      "voice_id": "Thái Sơn",
+      "gender": "Nam",
+      "region": "Nam",
+      "style": "Phong cách kể chuyện",
+      "featured": false,
+      "filename": "VN13_thai_son_nam_nam.wav",
+      "duration_s": 10.32
+    },
+    {
+      "code": "VN14",
+      "engine": "vieneu-tts",
+      "voice_id": "Xuân Vĩnh",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách tự nhiên",
+      "featured": false,
+      "filename": "VN14_xuan_vinh_nam_bac.wav",
+      "duration_s": 8.8
+    },
+    {
+      "code": "VN15",
+      "engine": "vieneu-tts",
+      "voice_id": "Thanh Bình",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách kể chuyện",
+      "featured": false,
+      "filename": "VN15_thanh_binh_nam_bac.wav",
+      "duration_s": 8.16
+    },
+    {
+      "code": "VN16",
+      "engine": "vieneu-tts",
+      "voice_id": "Ngọc Linh",
+      "gender": "Nữ",
+      "region": "Bắc",
+      "style": "Phong cách kể chuyện",
+      "featured": false,
+      "filename": "VN16_ngoc_linh_nu_bac.wav",
+      "duration_s": 9.12
+    },
+    {
+      "code": "VN17",
+      "engine": "vieneu-tts",
+      "voice_id": "Đoan Trang",
+      "gender": "Nữ",
+      "region": "Bắc",
+      "style": "Phong cách tự nhiên",
+      "featured": false,
+      "filename": "VN17_doan_trang_nu_bac.wav",
+      "duration_s": 9.52
+    },
+    {
+      "code": "VN18",
+      "engine": "vieneu-tts",
+      "voice_id": "Thục Đoan",
+      "gender": "Nữ",
+      "region": "Nam",
+      "style": "Phong cách kể chuyện",
+      "featured": false,
+      "filename": "VN18_thuc_doan_nu_nam.wav",
+      "duration_s": 10.32
+    },
+    {
+      "code": "VN19",
+      "engine": "vieneu-tts",
+      "voice_id": "Minh Triết",
+      "gender": "Nam",
+      "region": "Nam",
+      "style": "Phong cách tin tức",
+      "featured": false,
+      "filename": "VN19_minh_triet_nam_nam.wav",
+      "duration_s": 9.04
+    },
+    {
+      "code": "VN20",
+      "engine": "vieneu-tts",
+      "voice_id": "Mỹ Duyên",
+      "gender": "Nữ",
+      "region": "Nam",
+      "style": "Phong cách đọc truyện",
+      "featured": false,
+      "filename": "VN20_my_duyen_nu_nam.wav",
+      "duration_s": 11.92
+    },
+    {
+      "code": "VN21",
+      "engine": "vieneu-tts",
+      "voice_id": "Quỳnh Anh",
+      "gender": "Nữ",
+      "region": "Bắc",
+      "style": "Phong cách đọc truyện",
+      "featured": false,
+      "filename": "VN21_quynh_anh_nu_bac.wav",
+      "duration_s": 9.36
+    },
+    {
+      "code": "VN22",
+      "engine": "vieneu-tts",
+      "voice_id": "Đức Trí",
+      "gender": "Nam",
+      "region": "Nam",
+      "style": "Phong cách đọc truyện",
+      "featured": false,
+      "filename": "VN22_duc_tri_nam_nam.wav",
+      "duration_s": 12.4
+    },
+    {
+      "code": "VN23",
+      "engine": "vieneu-tts",
+      "voice_id": "Kim Thanh",
+      "gender": "Nữ",
+      "region": "Nam",
+      "style": "Phong cách đọc truyện",
+      "featured": false,
+      "filename": "VN23_kim_thanh_nu_nam.wav",
+      "duration_s": 12.64
+    },
+    {
+      "code": "VN24",
+      "engine": "vieneu-tts",
+      "voice_id": "Adam",
+      "gender": "Nam",
+      "region": "Nam",
+      "style": "Giọng đọc tự nhiên",
+      "featured": false,
+      "filename": "VN24_adam_nam_nam.wav",
+      "duration_s": 9.28
+    },
+    {
+      "code": "VN25",
+      "engine": "vieneu-tts",
+      "voice_id": "Quốc Tuấn",
+      "gender": "Nam",
+      "region": "Bắc",
+      "style": "Phong cách tự nhiên",
+      "featured": false,
+      "filename": "VN25_quoc_tuan_nam_bac.wav",
+      "duration_s": 8.8
+    },
+    {
+      "code": "ED01",
+      "engine": "edge-tts",
+      "voice_id": "vi-VN-HoaiMyNeural",
+      "gender": "Nữ",
+      "region": "Chuẩn",
+      "style": "Thân thiện, rõ chữ",
+      "featured": false,
+      "filename": "ED01_hoai_my_nu_edge_tts.wav",
+      "duration_s": 10.32
+    },
+    {
+      "code": "ED02",
+      "engine": "edge-tts",
+      "voice_id": "vi-VN-NamMinhNeural",
+      "gender": "Nam",
+      "region": "Chuẩn",
+      "style": "Thân thiện, rõ chữ",
+      "featured": false,
+      "filename": "ED02_nam_minh_nam_edge_tts.wav",
+      "duration_s": 10.22
+    }
+  ]
+}
