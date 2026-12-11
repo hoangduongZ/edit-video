@@ -1,16 +1,18 @@
+# OS & Editor
 .DS_Store
+._*
+Thumbs.db
+
+# Python / Node / Tool caches & artifacts
 .mypy_cache/
 **/__pycache__/
-*.pyc
+*.py[cod]
+.venv/
+node_modules/
+.hyperframes/
+*.log
+*.tmp
 
-# Project media, HyperFrames build artifacts, and generated deliverables
-/projects/*/input/*
-!/projects/*/input/.gitkeep
-/projects/*/template/*
-!/projects/*/template/.gitkeep
-/projects/*/work/*
-!/projects/*/work/.gitkeep
-/projects/*/review/*
-!/projects/*/review/.gitkeep
-/projects/*/output/*
-!/projects/*/output/.gitkeep
+# Local video projects (footage, templates, HyperFrames work, review snapshots, rendered outputs)
+/projects/*
+!/projects/.gitkeep
